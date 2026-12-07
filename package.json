@@ -1,0 +1,11 @@
+{
+  "name": "antigravity-zh-cn",
+  "version": "1.0.0",
+  "description": "Antigravity 简体中文全界面汉化补丁（支持主进程原生菜单/对话框与 Hub 前端界面）",
+  "scripts": {
+    "apply": "node patch.mjs apply",
+    "restore": "node patch.mjs restore",
+    "status": "node patch.mjs status",
+    "dry-run": "node patch.mjs apply --dry-run"
+  }
+}
